@@ -1,0 +1,21 @@
+{
+  "name": "Moldes de Roupas Infantis - by Carol",
+  "short_name": "Moldes Carol",
+  "description": "Moldes exclusivos de roupas infantis by Carol",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#F8BBD9",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDQgMjQ0IiBmaWxsPSIjRjhCQkQ5Ij48cGF0aCBkPSJtMjAwLTM3LTIyNy4zODggNjQgMzUuNTg2IDY0IDYzLjYxNSA2NC42NDIgNjQuNjQ0IDY0IDY0LjY4NSA2NC43MjggNjQuNzI4IDY0Ljc3MiA2NC43NzIgNjQuODYgNjQuOSA2NC45MDUzIDQ3LjYxNXMiLz48L3N2Zz4=",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDQgMjQ0IiBmaWxsPSIjRjhCQkQ5Ij48cGF0aCBkPSJtMjAwLTM3LTIyNy4zODggNjQgMzUuNTg2IDY0IDYzLjYxNSA2NC42NDIgNjQuNjQ0IDY0IDY0LjY4NSA2NC43MjggNjQuNzI4IDY0Ljc3MiA2NC43NzIgNjQuODYgNjQuOSA2NC45MDUzIDQ3LjYxNXMiLz48L3N2Zz4=",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
